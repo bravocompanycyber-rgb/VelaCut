@@ -1,11 +1,35 @@
+
+# Python cache
 __pycache__/
 *.py[cod]
-*.log
+*.pyo
+
+# Python virtual environments
 .venv/
 venv/
 env/
+
+# Installed packages
+site-packages/
+Lib/
+Include/
+Scripts/
+
+# Build outputs
 build/
 dist/
 *.spec
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini

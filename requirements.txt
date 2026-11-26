@@ -1,1 +1,22 @@
+# Desktop application
 PyQt5>=5.15.0,<5.16
+
+# Multimedia and frame processing
+av>=19.0
+numpy>=2.0
+opencv-python>=4.10
+Pillow>=11.0
+pyqtgraph>=0.14
+soundfile>=0.13
+scipy>=1.14
+
+# Application infrastructure
+psutil>=6.0
+platformdirs>=4.0
+pydantic>=2.0
+orjson>=3.10
+send2trash>=1.8
+natsort>=8.4
+packaging>=24.0
+requests>=2.32
+tqdm>=4.66
