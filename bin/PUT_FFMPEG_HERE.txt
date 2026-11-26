@@ -1,0 +1,2 @@
+VelaCut downloads FFmpeg automatically on first run.
+Offline? Copy ffmpeg.exe and ffprobe.exe into this folder.
